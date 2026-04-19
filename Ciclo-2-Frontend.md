@@ -3,4 +3,4 @@
 
 ## Historias de Usuario
 - [Definicion de Historias de Usuario](Definicion-HU)
-- [Detalles de Historias de Usuario](Detalle-HU)
+- [Detalles de Historias de Usuario](Detalles-de-HU)
