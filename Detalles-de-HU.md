@@ -71,7 +71,7 @@
 | **Nombre** | Dashboard gestión del refugio |
 | **Historia** | Como administrador quiero ver un resumen de adopciones y mascotas para gestionar eficientemente el refugio. |
 | **Criterios de aceptación** | 1. El sistema debe presentar un panel principal con métricas clave: total de mascotas en el refugio, solicitudes de adopción en espera y adopciones completadas.<br>2. La interfaz debe incluir un componente visual (gráfica o indicador de progreso) que resuma las actividades de adopción del último semestre.<br>3. El administrador debe poder filtrar la información del dashboard según la especie (Caninos o Felinos) para segmentar el análisis.<br>4. Si un usuario sin rol de administrador intenta acceder a esta URL, el sistema debe redirigirlo a la página principal o mostrar un mensaje de acceso denegado.<br>5. El sistema debe permitir la exportación de un resumen rápido de las estadísticas actuales en formato PDF o vista de impresión. |
-| **Mockup** | imagen |
+| **Mockup** | <img width="700" height="400" alt="HU07" src="https://github.com/user-attachments/assets/80e9d3c3-f30a-41dc-bb0b-355468e43cea" />|
 
 ---
 
@@ -82,7 +82,7 @@
 | **Nombre** | Registro de eventos médicos |
 | **Historia** | Como administrador quiero registrar vacunas y consultas para que el adoptante conozca el estado de salud de la mascota. |
 | **Criterios de aceptación** | 1. El sistema debe proporcionar un formulario específico para ingresar eventos de salud vinculados a una mascota existente.<br>2. Los campos obligatorios para el registro son: Tipo de evento (Vacuna, Desparasitación, Consulta General), Fecha del evento, Nombre del Veterinario y Descripción técnica.<br>3. El historial médico debe visualizarse en una tabla o lista cronológica dentro del perfil detallado de la mascota, accesible para cualquier usuario interesado.<br>4. El sistema debe impedir el registro de eventos médicos con fechas que aún no han ocurrido (fechas futuras).<br>5. Cada registro médico guardado debe generar automáticamente una actualización en el estado "Salud" de la mascota ("Pendiente de vacuna" a "Al día"). |
-| **Mockup** | imagen |
+| **Mockup** |<img width="700" height="400" alt="HU08" src="https://github.com/user-attachments/assets/33cccadd-6a6d-4da9-a2f3-71288a374436" />|
 
 ---
 
@@ -93,7 +93,7 @@
 | **Nombre** | Gestión de perfil de usuario |
 | **Historia** | Como usuario quiero actualizar mis datos de contacto para que el refugio pueda comunicarse conmigo fácilmente. |
 | **Criterios de aceptación** | 1. El usuario debe tener acceso a una vista de "Mi Perfil" donde se carguen sus datos actuales (Nombre, Teléfono, Dirección).<br>2. El sistema debe permitir la edición de la dirección de residencia y el teléfono de contacto para mantener la información actualizada ante el refugio.<br>3. Se debe incluir una opción para cargar o actualizar una imagen de perfil mediante un selector de archivos locales.<br>4. Al intentar guardar cambios, el sistema debe validar que el número de teléfono contenga exactamente 10 dígitos numéricos.<br>5. Si el usuario intenta salir de la edición sin guardar, el sistema debe solicitar una confirmación para no perder los cambios realizados. |
-| **Mockup** | imagen |
+| **Mockup** | <img width="700" height="400" alt="HU09" src="https://github.com/user-attachments/assets/bab044d0-9182-47e1-aaad-a28fbf4948df" />|
 
 ---
 
