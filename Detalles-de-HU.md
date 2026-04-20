@@ -104,7 +104,7 @@
 | **Nombre** | Iniciar proceso de adopción |
 | **Historia** | Como cliente quiero iniciar el proceso de adopción de una mascota para poder adoptarla. |
 | **Criterios de aceptación** | **Escenario 1: Solicitud de adopción exitosa**<br><br>Dado que el usuario está autenticado y existe una mascota disponible para adopción<br>Cuando el usuario selecciona la mascota e inicia el proceso de adopción<br>Entonces el sistema registra la solicitud de adopción correctamente.<br><br>**Escenario 2: Usuario no autenticado**<br><br>Dado que el usuario no ha iniciado sesión<br>Cuando intenta iniciar un proceso de adopción<br>Entonces el sistema solicita autenticarse antes de continuar.<br><br>**Escenario 3: Mascota no disponible**<br><br>Dado que la mascota ya no se encuentra disponible (estado diferente de AVAILABLE)<br>Cuando el usuario intenta iniciar la adopción<br>Entonces el sistema muestra un mensaje indicando que la mascota no está disponible.<br><br>**Escenario 4: Error en el registro**<br><br>Dado que ocurre un error en el sistema al registrar la adopción<br>Cuando el usuario intenta iniciar el proceso<br>Entonces el sistema informa que la solicitud no pudo ser registrada. |
-| **Mockup** | imagen |
+| **Mockup** | <img width="700" height="400" alt="Mesa de trabajo 2-80" src="https://github.com/user-attachments/assets/120e9d04-2331-4aa5-8c37-ffd3eeacc617" />|
 
 ---
 
@@ -115,7 +115,7 @@
 | **Nombre** | Gestionar estado de adopción |
 | **Historia** | Como administrador quiero gestionar el estado de una adopción para controlar su progreso. |
 | **Criterios de aceptación** | **Escenario 1: Cambio de estado exitoso**<br><br>Dado que existe una adopción registrada y el administrador tiene permisos válidos<br>Cuando el administrador actualiza el estado de la adopción<br>Entonces el sistema guarda el nuevo estado correctamente.<br><br>**Escenario 2: Adopción no encontrada**<br><br>Dado que la adopción no existe en el sistema<br>Cuando el administrador intenta gestionarla<br>Entonces el sistema muestra un mensaje indicando que la adopción no fue encontrada.<br><br>**Escenario 3: Estado inválido**<br><br>Dado que existe una adopción registrada<br>Cuando el administrador intenta asignar un estado no válido<br>Entonces el sistema rechaza la operación y muestra un mensaje de error.<br><br>**Escenario 4: Usuario sin permisos**<br><br>Dado que el usuario no tiene rol de administrador<br>Cuando intenta gestionar el estado de una adopción<br>Entonces el sistema deniega el acceso y muestra un mensaje de permisos insuficientes.<br><br>**Escenario 5: Persistencia del estado**<br><br>Dado que el estado de la adopción fue actualizado<br>Cuando se consulta nuevamente la adopción<br>Entonces el sistema muestra el estado actualizado correctamente. |
-| **Mockup** | imagen |
+| **Mockup** |<img width="700" height="400" alt="Mesa de trabajo 6-80" src="https://github.com/user-attachments/assets/80b817b0-ef06-4c23-bdda-35a104d3f040" /> |
 
 ---
 
@@ -126,11 +126,12 @@
 | **Nombre** | Registrar devolución de mascota |
 | **Historia** | Como administrador quiero gestionar el estado de una adopción para controlar su progreso. |
 | **Criterios de aceptación** | **Escenario 1: Devolución registrada exitosamente**<br><br>Dado que existe una adopción activa o en curso y el administrador tiene permisos válidos<br>Cuando el administrador registra la devolución de la mascota<br>Entonces el sistema guarda la devolución correctamente y actualiza el estado de la mascota a "RETURNED".<br><br>**Escenario 2: Adopción no encontrada**<br><br>Dado que no existe una adopción asociada a la mascota<br>Cuando el administrador intenta registrar la devolución<br>Entonces el sistema muestra un mensaje indicando que la adopción no fue encontrada.<br><br>**Escenario 3: Datos incompletos**<br><br>Dado que el administrador no diligencia todos los campos requeridos (motivo, fecha)<br>Cuando intenta registrar la devolución<br>Entonces el sistema rechaza el registro e indica los datos faltantes.<br><br>**Escenario 4: Usuario sin permisos**<br><br>Dado que el usuario no tiene rol de administrador<br>Cuando intenta registrar una devolución<br>Entonces el sistema deniega la acción y muestra un mensaje de permisos insuficientes.<br><br>**Escenario 5: Fecha inválida**<br><br>Dado que el administrador ingresa una fecha de devolución futura<br>Cuando intenta registrar la devolución<br>Entonces el sistema rechaza el registro y muestra un mensaje de error. |
-| **Mockup** | imagen |
+| **Mockup** |<img width="700" height="400" alt="Mesa de trabajo 6_1-80" src="https://github.com/user-attachments/assets/73496e96-d22c-47c2-8d8a-2373d8466654" />|
 
 ---
 
 # HU13
+### estos son mockups que se lanzaran postereormente ...(extras)
 
 | Elemento | Descripción |
 |----------|-------------|
